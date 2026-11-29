@@ -85,17 +85,15 @@ Aspiring .NET Full Stack Developer
 
 # Registeration form
 
-<img width="944" height="469" alt="Screenshot 2026-11-27 202532"
-  src="https://github.com/user-attachments/assets/0ee97d62-5ac0-45d7-
-  8058-4cf020b9a899" />
+<img width="944" height="469" alt="Screenshot 2026-11-27 202532" src="https://github.com/user-attachments/assets/7da6cde1-f145-4b74-8bbd-fb4daa5d74de" />
+
 
 
   # Login Page
 
 
-  <img width="950" height="437" alt="Screenshot 2026-11-27 202548"
-    src="https://github.com/user-attachments/assets/e70bd1dd-3f99
-    -44dc-a3c7-247058ed8c69" />
+<img width="950" height="437" alt="Screenshot 2026-11-27 202548" src="https://github.com/user-attachments/assets/1eb62d19-db96-4d10-af81-8abf46664363" />
+
 
 
 # show Details
